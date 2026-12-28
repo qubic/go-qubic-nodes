@@ -1,6 +1,6 @@
 module github.com/qubic/go-qubic-nodes
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/ardanlabs/conf v1.5.0
