@@ -36,8 +36,8 @@ github.com/prometheus/common v0.72.0 h1:tAYsE+sPJxIncDAobm4H5aQjmox9ZxEIIqPbiffa
 github.com/prometheus/common v0.72.0/go.mod h1:77NWqAQ2tXT7BIK40qjJdw5Acrsrg1TlHAnsQi3i6mk=
 github.com/prometheus/procfs v0.22.0 h1:6q9+/JL9IKAPbCmBrv9n5O5Ty3NKnciV5X7YGw0oics=
 github.com/prometheus/procfs v0.22.0/go.mod h1:CvmFr/GVhIjIvWJZW3tgkODBQMRIf0EyWMQLHCHab58=
-github.com/qubic/go-node-connector/v2 v2.4.1 h1:h5Xx71qrzIbbnjs3j33r+a+stT57ZtOzzMER1EH7f38=
-github.com/qubic/go-node-connector/v2 v2.4.1/go.mod h1:CxPmPkUYc+EeZFmnw4CIy7H+cZez4eAhz5MsfSwT7CI=
+github.com/qubic/go-node-connector/v2 v2.4.2 h1:wvTkfzVdsMA6A4btAkDvTK/gBY60hwxUince03CkNr0=
+github.com/qubic/go-node-connector/v2 v2.4.2/go.mod h1:CxPmPkUYc+EeZFmnw4CIy7H+cZez4eAhz5MsfSwT7CI=
 github.com/qubic/go-schnorrq v1.2.0 h1:m1HXtr8155Ototanmiacn/UjHhe2ULNyxzMzAVeXVR4=
 github.com/qubic/go-schnorrq v1.2.0/go.mod h1:PzR4tOF8tWBAP2s924lHlomlPQP6c3+rQmnYMGls6M8=
 github.com/silenceper/pool v1.0.0 h1:JTCaA+U6hJAA0P8nCx+JfsRCHMwLTfatsm5QXelffmU=

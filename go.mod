@@ -5,7 +5,7 @@ go 1.26.12
 require (
 	github.com/ardanlabs/conf v1.5.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/qubic/go-node-connector/v2 v2.4.1
+	github.com/qubic/go-node-connector/v2 v2.4.2
 	github.com/stretchr/testify v1.12.1
 )
 
